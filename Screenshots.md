@@ -1,2 +1,1 @@
-![](FirebaseAuthScreenshots/Screenshot_1548821911.png)
-      
+![](https://github.com/MatthewTimmons/FirebaseAuthExample/blob/Test/FirebaseAuthScreenshots/Screenshot_1548821911.png)
